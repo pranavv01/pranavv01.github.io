@@ -38,6 +38,8 @@ export const metadata: Metadata = {
     "NILM",
     "CSIR-CSIO",
   ],
+  // Points every host (GitHub Pages, Netlify mirror) at the GitHub Pages URL.
+  alternates: { canonical: "/" },
   authors: [{ name: "Pranav Anand", url: siteUrl }],
   creator: "Pranav Anand",
   openGraph: {

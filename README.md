@@ -35,3 +35,5 @@ The visual test expects the development server at `http://localhost:3000`. It ch
 ## Deployment
 
 Pushes to `main` build and deploy the static export through GitHub Actions. The production site is available at [pranavv01.github.io](https://pranavv01.github.io).
+
+Netlify also builds every push as a mirror, using `netlify.toml` (build `npm run build`, publish `out`). The canonical URL stays on GitHub Pages.
