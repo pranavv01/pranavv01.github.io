@@ -36,7 +36,7 @@ async function inspect(label) {
       .filter((image) => !image.complete || image.naturalWidth === 0)
       .map((image) => image.getAttribute("src")),
     heroBottom: Math.round(document.querySelector(".hero")?.getBoundingClientRect().bottom || 0),
-    proofTop: Math.round(document.querySelector(".proof-band")?.getBoundingClientRect().top || 0),
+    statsTop: Math.round(document.querySelector(".stats-band")?.getBoundingClientRect().top || 0),
   }));
 
   if (result.pageWidth > result.viewportWidth) {
@@ -54,7 +54,7 @@ const desktop = await inspect("desktop");
 await page.screenshot({ path: `${outputDir}/portfolio-desktop-viewport.png` });
 await page.screenshot({ path: `${outputDir}/portfolio-desktop.png`, fullPage: true });
 
-const resumeResponse = await context.request.get(`${baseUrl}/Pranav-Anand-AI-Engineer-CV.pdf`);
+const resumeResponse = await context.request.get(`${baseUrl}/Pranav-Anand-Resume.pdf`);
 if (!resumeResponse.ok()) throw new Error(`Resume returned HTTP ${resumeResponse.status()}`);
 if (!resumeResponse.headers()["content-type"]?.includes("application/pdf")) {
   throw new Error("Resume endpoint did not return a PDF");
@@ -68,7 +68,7 @@ await page.screenshot({ path: `${outputDir}/portfolio-mobile-viewport.png` });
 
 const menuButton = page.locator(".menu-button");
 await menuButton.click();
-if (!(await page.getByRole("link", { name: "Selected work" }).last().isVisible())) {
+if (!(await page.getByRole("link", { name: "Projects" }).last().isVisible())) {
   throw new Error("Mobile navigation did not open");
 }
 await menuButton.click();

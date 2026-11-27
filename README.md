@@ -1,11 +1,14 @@
 # Pranav Anand - Portfolio
 
-Personal portfolio for Pranav Anand, an AI Engineer working across applied machine learning, RAG systems, intelligent energy analytics, and accessible software.
+Personal portfolio for Pranav Anand, a Software Engineer working across .NET and Spring Boot applications, LLM and RAG systems, and end-to-end machine learning pipelines.
+
+All content lives in `src/data/portfolio.ts` and mirrors `public/Pranav-Anand-Resume.pdf`. To update the site, edit that file and replace the PDF. The GitHub section loads repositories live from the GitHub API and falls back to a built-in snapshot.
 
 ## Stack
 
 - Next.js App Router and TypeScript
-- Tailwind CSS with a custom responsive design system
+- Custom CSS design system (dark and light themes)
+- Interactive client components: animated signal canvas, skill-to-project filtering, experience tabs, live GitHub repo explorer
 - Lucide icons
 - Playwright browser verification
 - GitHub Pages deployment

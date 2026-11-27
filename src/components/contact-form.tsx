@@ -43,6 +43,10 @@ export function ContactForm() {
 
   return (
     <form className="contact-form" onSubmit={openGmail}>
+      <p className="form-title" aria-hidden="true">
+        <span className="dot r" /><span className="dot y" /><span className="dot g" />
+        <span>new-message.txt</span>
+      </p>
       <div className="field-row">
         <label>
           Your name
@@ -60,7 +64,7 @@ export function ContactForm() {
       </label>
 
       <div className="form-actions">
-        <button className="button button-light" type="submit">
+        <button className="button button-primary" type="submit">
           <Send size={17} aria-hidden="true" />
           Continue in Gmail
         </button>

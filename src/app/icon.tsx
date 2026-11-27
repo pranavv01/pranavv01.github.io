@@ -14,14 +14,14 @@ export default function Icon() {
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          background: "#102f28",
-          color: "#ffffff",
+          background: "linear-gradient(135deg, #38e8c6, #7c8cff)",
+          color: "#04110e",
           fontFamily: "Arial, sans-serif",
           fontSize: 15,
           fontWeight: 700,
         }}
       >
-        PA<span style={{ color: "#dc572e" }}>.</span>
+        PA
       </div>
     ),
     size,
